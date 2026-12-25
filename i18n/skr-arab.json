@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"iframepage": "Iframe صفحہ",
+	"iframepage-desc": "ہک خاص صفحے وچ iframe جڑݨ دی اجازت ݙیندے",
+	"iframepage-error-wgifsrc": "<code>$wgIframePageSrc</code> متغیر <code>LocalSettings.php</code> وچ مقرر کرݨا پوسے۔"
+}
